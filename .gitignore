@@ -1,0 +1,66 @@
+# -----------------------------------------------------------------------------
+# Surgery Writing Assistant — .gitignore
+# -----------------------------------------------------------------------------
+# This repository ships the framework only. Personal or institutional
+# artifacts (historical grant applications, patient case files, biosketches,
+# institutional documents) are deliberately kept out of version control.
+# Populate these directories locally with your own materials — they will be
+# ignored by git.
+# -----------------------------------------------------------------------------
+
+# --- Historical / personal artifacts (never pushed) --------------------------
+artifacts/archive/
+artifacts/active-documents/*/
+!artifacts/active-documents/.gitkeep
+
+# --- Populated knowledge base (user-specific content) ------------------------
+# Ignore directory contents but preserve the folder structure via .gitkeep.
+knowledge/cases/*
+knowledge/grants/*
+knowledge/literature/*
+knowledge/media/*
+knowledge/research/*
+!knowledge/cases/.gitkeep
+!knowledge/grants/.gitkeep
+!knowledge/literature/.gitkeep
+!knowledge/media/.gitkeep
+!knowledge/research/.gitkeep
+
+# --- Local Claude Code state -------------------------------------------------
+.claude/settings.local.json
+.claude/state.json
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- OS / editor artifacts ---------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Office / binary document lockfiles --------------------------------------
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+.~lock.*
+
+# --- Generated files ---------------------------------------------------------
+*.log
+*.tmp
+*.bak
