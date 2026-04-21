@@ -22,8 +22,8 @@ The Surgery Writing Assistant is an orchestrator-routed, multi-agent system. The
 
 | Source | Path | Contents |
 |--------|------|----------|
-| PDF Library | `../library/` | ~2100 surgical papers in topic subdirectories |
-| BibTeX Files | `../bibs/` | ~2630 citation metadata files (primary citation source) |
+| PDF Library | `../library/` | surgical papers in topic subdirectories |
+| BibTeX Files | `../bibs/` | citation metadata files (primary citation source) |
 
 ---
 
