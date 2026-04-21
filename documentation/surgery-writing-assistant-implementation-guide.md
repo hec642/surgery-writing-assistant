@@ -94,7 +94,7 @@ Provide the @template agent with:
 @navigate searches `knowledge/`, `../library/`, and `../bibs/` based on the Production Plan scope. It produces the Knowledge Inventory with:
 
 - All relevant files found (with year, evidence level, file path)
-- Currency flags (guidelines >5yr, RCTs >10yr, epidemiology >7yr)
+- Currency flags (guidelines >5 yrs, RCTs >10 yrs, epidemiology >7 yrs)
 - Gaps with PICO search suggestions
 - File Manifest ready for @synthesize handoff
 
