@@ -64,3 +64,6 @@ desktop.ini
 *.log
 *.tmp
 *.bak
+
+# ── Obsidian vault config (per-machine; kept out of this public repo) ──
+.obsidian/
